@@ -4,7 +4,7 @@ Cumulus is a cloud-native pipeline that is extremely fast, serves many modalitie
 
 Using in the Terra Cloud Computing Environment  
 - Cumulus is installed in Terra, please go to this [Featured Workspace](https://app.terra.bio/#workspaces/kco-tech/Cumulus).
-- To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851-How-to-clone-a-workspace). 
+- To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851-How-to-clone-a-workspace). The featured workspace will guide you through using the pipeline to replicate published data analysis.  
 
 Using outside of the Terra Cloud Computing Environment  
 
