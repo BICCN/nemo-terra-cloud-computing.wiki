@@ -8,9 +8,13 @@ Using in the Terra Cloud Computing Environment
 - Additional documentation is found [here](https://cumulus.readthedocs.io/en/latest/cellranger.html)
 
 Using outside of the Terra Cloud Computing Environment  
-- Documentation on running the pipeline from command line is supported [here](https://cumulus.readthedocs.io/en/latest/index.html).
-- The GitHub Repo is found [here](https://github.com/klarman-cell-observatory/cumulus).
+- Documentation on running the pipeline from command line is supported [here](https://cumulus.readthedocs.io/en/latest/index.html).  
+- The GitHub Repo is found [here](https://github.com/klarman-cell-observatory/cumulus).  
 
 ## Citation
 
 Please read more and, if you use Cumulus or Pegasus, cite ["Cumulus: a cloud-based data analysis framework for large-scale single-cell and single-nucleus RNA-seq"](https://www.biorxiv.org/content/10.1101/823682v1.full).  
+
+## Support  
+
+Please contact the Cumulus team for questions around Cumulus/Pegasus at cumulus-support@googlegroups.com .
