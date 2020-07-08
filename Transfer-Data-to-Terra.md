@@ -3,7 +3,8 @@
 Cumulus is a cloud-native pipeline that is extremely fast, serves many modalities, and performs downstream analyses like clustering, differential expression, and more. Pegasus is an underlying library that is used by Cumulus to perform much of the underlying analysis. Both the pipeline (Cumulus) and the underlying toolset (Pegasus) are made available to you for your use.  
 
 Using in the Terra Cloud Computing Environment  
-- Cumulus is installed in Terra, please go to this Featured Workspace to use it.  
+- Cumulus is installed in Terra, please go to this [Featured Workspace](https://app.terra.bio/#workspaces/kco-tech/Cumulus).
+- To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851-How-to-clone-a-workspace). 
 
 Using outside of the Terra Cloud Computing Environment  
 
