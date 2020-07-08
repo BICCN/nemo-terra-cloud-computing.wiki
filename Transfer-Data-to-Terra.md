@@ -17,4 +17,4 @@ Please read more and, if you use Cumulus or Pegasus, cite ["Cumulus: a cloud-bas
 
 ## Support  
 
-Please contact the Cumulus team for questions around Cumulus/Pegasus at cumulus-support@googlegroups.com .
+Please contact the Cumulus team for questions around Cumulus/Pegasus at cumulus-support@googlegroups.com .   
