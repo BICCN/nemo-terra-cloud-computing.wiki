@@ -1,4 +1,4 @@
-## Cumulus / Pagasus
+## Cumulus / Pegasus
 
 Cumulus is a cloud-native pipeline that is extremely fast, serves many modalities, and performs downstream analyses like clustering, differential expression, and more. Pegasus is an underlying library that is used by Cumulus to perform much of the underlying analysis. Both the pipeline (Cumulus) and the underlying toolset (Pegasus) are made available to you for your use.  
 
