@@ -6,4 +6,4 @@
 6. [Smart-seq Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Transfer-Data-to-Terra)
 7. [snATAC-seq Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Transfer-Data-to-Terra)
 8. [snmC Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Transfer-Data-to-Terra)
-9. [Cumulus/Pegasus](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Transfer-Data-to-Terra)
+9. [Cumulus/Pegasus](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Cumulus-Pegasus)
