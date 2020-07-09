@@ -7,19 +7,20 @@ Cumulus is a cloud-native pipeline that is extremely fast, serves many modalitie
 Using Cumulus in the Terra Cloud Computing Environment  
 - Cumulus is installed in Terra, please go to this [Featured Workspace](https://app.terra.bio/#workspaces/kco-tech/Cumulus).
 - To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851-How-to-clone-a-workspace). The featured workspace will guide you through using the pipeline to replicate published data analysis.  
-- Additional documentation is found [here](https://cumulus.readthedocs.io)  
+- Additional documentation is found [here](https://cumulus.readthedocs.io).  
 
 Using Cumulus outside of the Terra Cloud Computing Environment  
-- Documentation on running the pipeline from the command-line is supported [here](https://cumulus.readthedocs.io/en/latest/index.html).  
-- The GitHub Repo is found [here](https://github.com/klarman-cell-observatory/cumulus).  
+- WDLs can be ran outside of Terra using the Cromwell and miniWDL execution engines.  
+- Cromwell documentation can be found [here](https://cromwell.readthedocs.io/en/stable/), [GitHub](https://github.com/broadinstitute/cromwell).  
+- miniWDL documentation can be found [here](https://github.com/chanzuckerberg/miniwdl).  
 
 ### Pegasus
 
 In case you would like to leverage Pegasus for your own scripting needs or to develop customer pipelines, we also make Pegasus available as a command-line tool.  
 
 Here are some related links to get started:  
-- [Documentation for Pegasus](https://pegasus.readthedocs.io)
-- The GitHub Repo is found [here](https://github.com/klarman-cell-observatory/pegasus)
+- Pegasus documentation can be found [here](https://pegasus.readthedocs.io).  
+- The GitHub Repo is found [here](https://github.com/klarman-cell-observatory/pegasus).  
 
 ## Citation
 
