@@ -7,7 +7,7 @@ This will include the following steps:
 1. Navigate to Data section of [NeMO Data Portal](#go-to-the-nemo-archive-portal)
 2. Use [faceted or advanced search](#faceted-search) to identify the datasets of interest
 3. [Add the files to the shopping cart](#add-to-shopping-cart)
-4. [Download manifest file(s)](#download-manifest-file)
+4. [Download manifest file(s)](#terra-transfer)
 
 
 ## Step 1. Go to the NeMO Archive Portal <a name="go-to-the-nemo-archive-portal"></a>
@@ -48,11 +48,9 @@ The shopping cart icon on the top right of the page will display the number of i
 
 [top](#top)
 
-## Step 4. Download Manifest File <a name="download-manifest-file"></a>
-Click on the shopping cart to view the contents of the shopping cart. You can download the manifest file which includes the information needed by the [NeMO-FireCloud Client](https://github.com/nemoarchive/firecloud-client) to fetch the data from NeMO.
+## Step 4. Transfer Data to Terra <a name="terra-transfer"></a>
+Click on the shopping cart to view the contents of the shopping cart. You can transfer the files to Terra which includes metadata for leveraging pipelines.  
 
-[[site_figures/nemo_data_portal/nemo-archive-download-manifest.png]]
-
-Click on the Download button to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the "File Metadata" file.
+Click on the Terra button to transfer data. You may also optionally download the data and metadata with the download manifest option.
 
 [top](#top)
