@@ -4,7 +4,7 @@
 
 The Terra environment has over 1500 workflows sourced from public workflows in the workflow repository as well as DockStore. You are welcome to contribute a workflow and contribute to open science. To browse workflows start here, [Terra workflows](https://app.terra.bio/#library/code).  
 
-The BCDC has been working with the BICCN community, specifically the Joe Ecker lab and the Center for Epigenomics of the Mouse Brain Atlas to provide a cloud-native version of the methyl-C-seq pipeline used in processing BICCN single nuclei methylomics data. You are welcome to use any available pipeline (or provide your own public or private pipeline), but we hope you consider this snMC-seq pipeline from our scientific community. The easiest way to get BICCN data to use in the snMC-seq pipeline is through the [NeMO archive](https://nemoarchive.org/data).   
+The BCDC has been working with the BICCN community, specifically the Joe Ecker lab and the Center for Epigenomics of the Mouse Brain Atlas (CEMBA) to provide a cloud-native version of the methyl-C-seq pipeline used in processing BICCN single nuclei methylomics data. You are welcome to use any available pipeline (or provide your own public or private pipeline), but we hope you consider this snMC-seq pipeline from our scientific community. The easiest way to get BICCN data to use in the snMC-seq pipeline is through the [NeMO archive](https://nemoarchive.org/data).   
 
 ### Documentation  
 
