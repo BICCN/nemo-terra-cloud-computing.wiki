@@ -4,3 +4,5 @@ The [Brain Cell Data Center](https://biccn.org) partners with the BICCN consorti
 
 1. BICCN data access through the [NeMO archive](https://nemoarchive.org/data).  
 2. Cloud computing and pipelines access through [Terra](https://app.terra.bio).  
+
+[[site_figures/bcdc-overview.png]]
