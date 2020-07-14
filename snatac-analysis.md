@@ -8,7 +8,7 @@ The BCDC has been working with the BICCN community, specifically the Bing Ren la
 
 - The snATAC-seq cloud-native Pipeline is documented in this GitHub repository [here](https://github.com/HumanCellAtlas/skylab/tree/master/pipelines/snap-atac).   
 - A featured workspace with the snATAC-seq pipeline installed can be found [here](https://app.terra.bio/#workspaces/brain-initiative-bcdc/SnapATAC_Pipeline).   
-  - To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851--How-to-clone-a-workspace). The featured workspace will guide you through using the pipeline to replicate published data analysis.   
+  - To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851--How-to-clone-a-workspace). The featured workspace will guide you through using the pipeline.   
 - The Bing Ren lab additionally provides a [SnapATAC GitHub repository](https://github.com/r3fang/SnapATAC).   
 
 ### Support and Feedback
