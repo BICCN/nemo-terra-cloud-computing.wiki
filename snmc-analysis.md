@@ -6,7 +6,7 @@ The BCDC has been working with the BICCN community, specifically the Joe Ecker l
 
 ### Documentation  
 
-- A featured workspace with the mC-seq pipeline installed can be found [here](https://app.terra.bio/#workspaces/brain-initiative-bcdc/Methyl-c-seq_Pipeline).   
+- A featured workspace with the methyl-C-seq pipeline installed can be found [here](https://app.terra.bio/#workspaces/brain-initiative-bcdc/Methyl-c-seq_Pipeline).   
   - To use the workspace you will need to [log in](https://app.terra.bio), [set-up billing](https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra), and [clone the workspace](https://support.terra.bio/hc/en-us/articles/360026130851--How-to-clone-a-workspace). The featured workspace will guide you through using the pipeline.      
 
 ### Support and Feedback
