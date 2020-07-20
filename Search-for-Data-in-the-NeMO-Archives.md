@@ -53,4 +53,6 @@ Click on the shopping cart to view the contents of the shopping cart. You can tr
 
 Click on the Terra button to transfer data. You may also optionally download the data and metadata with the download manifest option.
 
+[[site_figures/nemo_data_portal/transfer_data_terra.png]]
+
 [top](#top)
