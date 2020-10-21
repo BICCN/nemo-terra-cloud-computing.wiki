@@ -1,4 +1,4 @@
-### snMC-seq
+### snmC-seq
 
 The Terra environment has over 1500 workflows sourced from public workflows in the workflow repository as well as DockStore. You are welcome to contribute a workflow and contribute to open science. To browse workflows start here, [Terra workflows](https://app.terra.bio/#library/code).  
 
