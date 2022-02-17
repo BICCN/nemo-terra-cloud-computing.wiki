@@ -2,8 +2,3 @@
 2. [Overview](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Overview)
 3. [Search for Data in the NeMO Archives](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Search-for-Data-in-the-NeMO-Archives)
 4. [Transfer Data to Terra](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Transfer-Data-to-Terra)
-5. [3' Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/3-prime-analysis)
-6. [Smart-seq Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/smartseq-analysis)
-7. [snATAC-seq Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/snatac-analysis)
-8. [snmC Analysis](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/snmc-analysis)
-9. [Cumulus/Pegasus](https://github.com/BICCN/nemo-terra-cloud-computing/wiki/Cumulus-Pegasus)
