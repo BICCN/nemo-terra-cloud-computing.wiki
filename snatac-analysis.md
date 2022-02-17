@@ -1,3 +1,3 @@
-To learn about BICCN uniform processing pipelines, please go (here)[https://biccn.org/tools/biccn-pipelines].   
+To learn about BICCN uniform processing pipelines, please go [here](https://biccn.org/tools/biccn-pipelines).   
 
 The Terra environment has over 1500 workflows sourced from public workflows in the workflow repository as well as DockStore. You are welcome to contribute a workflow and contribute to open science. To browse workflows start here, [featured Terra workflows and analysis](https://app.terra.bio/#library/showcase).    
